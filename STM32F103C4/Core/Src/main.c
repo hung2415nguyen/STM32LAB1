@@ -95,6 +95,10 @@ int main(void)
   {
     /* USER CODE END WHILE */
 	  //TODO
+	  HAL_GPIO_WritePin(GPIOB, GPIO_PIN_12, SET);
+	  HAL_Delay(500);
+	  HAL_GPIO_WritePin(GPIOB, GPIO_PIN_12, RESET);
+	  HAL_Delay(500);
     /* USER CODE BEGIN 3 */
   }
   /* USER CODE END 3 */
